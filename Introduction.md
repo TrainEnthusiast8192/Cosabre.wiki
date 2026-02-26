@@ -11,7 +11,7 @@ One of the ROM chips always present on OBX boards is the Imports EPROM, where li
 
 OBX boards are, as such, inlined with compound power lines. This prevents USB killer devices and their derivatives from frying the board, and also means that a laptop plugged into the board will be instantly fried.
 
-Of course, not everybody has one of these lying around, so official hardware emulators exist as libraries that you use on your personal
+Of course, not everybody has one of these lying around, so official hardware emulators exist as libraries that you use on your personal PC to simulate the target hardware, for testing purposes. For release, you'd switch to the actual hardware library. Flag-based implementations are a language feature that will be of great help for this later on.
 
 ## Language Goals
 The main objective of Cosabre is to take advantage of specialized hardware in order to provide security with maximum performance, while
@@ -20,6 +20,9 @@ at the same time avoiding looking like Minecraft enchantment table gibberish (lo
 Cosabre shifts the cognitive load away from bloat and towards conceptual aspects. Where C++ has decades of baggage that forces developers to memorize large swathes of near-arbitrary information, Cosabre aims to get devs thinking less about the differences between 'thread' and 'jthread', and more about ownership, safety, memory, and ergonomics. Not that C++ devs don't do those last things, it's just that Cosabre devs _only_ do those things, which means those things get a bigger share of brainpower.
 
 The language uses C-style syntax, with curly braces and parentheses, but isn't afraid to leverage special syntax as well. This should help ease the largest amount possible of devs into Cosabre.
+
+## Language Features
+Cosabre has official modules for reflection (both compile-time only and runtime), cryptography, query syntax, I/O, advanced math, macros, hardware abstractions, inheritance, currying, networking and more.
 
 > Next up: [2. Getting Started](getting_started)
 
