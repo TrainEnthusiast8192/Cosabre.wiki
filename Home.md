@@ -1,4 +1,4 @@
-### Cosabre Programming Language Wiki
+# Cosabre Programming Language Wiki
 Welcome to the official wiki for the fictional programming language Cosabre!
 This wiki serves as both guidance and specification for the Cosabre 3.0 programming language.
 
