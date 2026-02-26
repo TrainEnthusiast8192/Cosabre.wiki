@@ -17,7 +17,7 @@ while other features of the language are added in as external modules.
 Nerds.
 
 ## What should I do if I want to _learn Cosabre_?
-See > Next: [1. Introduction](Introduction)
+See [1. Introduction](Introduction)
 
 ## What should I do if I want to _contribute to the in-universe Cosabre ecosystem_?
 Clone the wiki, and go wild! Pull requests will (occasionally) be reviewed and merged/rejected (no promises!).
