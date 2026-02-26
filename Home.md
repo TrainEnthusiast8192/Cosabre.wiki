@@ -15,3 +15,12 @@ while other features of the language are added in as external modules.
 
 ## Who is this for?
 Nerds.
+
+## What should I do if I want to _learn Cosabre_?
+See > Next: [1. Introduction](Introduction)
+
+## What should I do if I want to _contribute to the in-universe Cosabre ecosystem_?
+Clone the wiki, and go wild! Pull requests will (occasionally) be reviewed and merged/rejected (no promises!).
+
+## What should I do if I want to _use the Cosabre project for a different project_?
+Go ahead. I haven't even bothered to attach a license to this. I trust you to credit me, but I don't have lawyers on hold so who cares.
